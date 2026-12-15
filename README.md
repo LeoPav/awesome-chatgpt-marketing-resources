@@ -14,6 +14,7 @@
 ## Free Resources
 
 - [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering) — official guide from OpenAI
+- [FairValid MCP guide](https://fairvalid.com/help/mcp) — vendor guide to connecting ChatGPT to supplied-email verification; an account and limited free or paid credits are required.
 - [r/ChatGPT](https://www.reddit.com/r/ChatGPT/) — active community with real marketing use cases
 - [Learn Prompting](https://learnprompting.org) — open source prompting guide
 
